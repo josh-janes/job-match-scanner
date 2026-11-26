@@ -1,0 +1,71 @@
+# Deterministic filters that run before any LLM call. Copy to filters.yaml (gitignored)
+# and edit; without filters.yaml, jobscan uses this file. Patterns are
+# case-insensitive Python regexes. Each rejected posting records the rule name.
+
+title_include:
+  - software engineer
+  - software developer
+  - backend
+  - platform
+  - infrastructure
+  - ai engineer
+  - ml engineer
+  - applied ai
+  - llm
+  - full[- ]stack
+  - forward deployed
+
+title_exclude:
+  - staff
+  - principal
+  - distinguished
+  - director
+  - manager
+  - head of
+  - \bvp\b
+  - intern
+  - new grad
+  - junior
+  - associate
+  - sales
+  - solutions? engineer
+  - support engineer
+  - data analyst
+  - designer
+  - recruit
+  - research scientist
+
+# Seniority: titles with a preferred level word pass; titles with no level word
+# pass; titles with a rejected level word (and no preferred one) are dropped.
+seniority_preferred: ["senior", "\\bsr\\.?\\b", "\\bii\\b", "\\biii\\b"]
+seniority_rejected: ["\\bi\\b", "\\b1\\b", "entry[- ]level", "graduate", "early career"]
+
+locations_allowed:
+  remote_countries: [US, CA]           # remote roles open to these countries (ISO codes)
+  remote_regions: [north_america, americas, global]
+  # Onsite or hybrid. Known metros: sf_bay_area, nyc, seattle, toronto, vancouver, calgary
+  metros: [sf_bay_area, nyc]
+
+# Postings limited entirely to these regions are dropped.
+location_exclude_regions: [eu, uk, india, apac]
+
+# Description patterns that mean the candidate is ineligible. Plain "citizenship" is not
+# used on its own because almost every US EEO statement mentions
+# "citizenship status".
+description_exclude:
+  - "u\\.?s\\.? citizenship (is )?required"
+  - "must be (a )?u\\.?s\\.? citizens?"
+  - "requires? u\\.?s\\.? citizenship"
+  - "security clearance"
+  - "clearance (is )?required"
+  - "active (secret|top secret|ts) clearance"
+  - "TS/SCI"
+
+max_scored_per_run: 60
+
+# When more postings pass than max_scored_per_run, roles posted in the last
+# recent_days are scored first (before tier), then by tier, then newest first.
+recent_days: 14
+
+# Drop postings that have been open longer than this many days (postings with no date pass).
+max_age_days: 30

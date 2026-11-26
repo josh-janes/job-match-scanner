@@ -1,0 +1,194 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/8033261003",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 5902947003,
+   "location": {
+    "name": "Remote Canada"
+   },
+   "metadata": [
+    {
+     "id": 4128552003,
+     "name": "External Department",
+     "value": "Engineering",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28890347003,
+     "name": "PERM Job?",
+     "value": false,
+     "value_type": "yes_no"
+    }
+   ],
+   "id": 8033261003,
+   "updated_at": "2026-10-30T17:15:12-04:00",
+   "requisition_id": "JR104516",
+   "title": "Machine Learning Engineer II (ROA + LTV ML)",
+   "company_name": "Affirm",
+   "first_published": "2026-10-16T09:19:05-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;\n&lt;p&gt;As a Machine Learning Engineer on our team, you will be at the forefront of developing high-quality, production-ready models that play a central role in our decision-making processes. Your contributions will be instrumental in shaping our financial landscape. If you have a strong interest in machine learning and enjoy challenging work, Affirm is the place for you!&lt;/p&gt;\n&lt;p&gt;What you&#39;ll do&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;Use Affirm\u2019s proprietary and other third party data to develop machine learning models that predict the likelihood of default and make an approval or decline decision to achieve business objectives&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Partner with platform and product engineering teams to build model training, decisioning, and monitoring systems&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Research ground breaking solutions and develop prototypes that drive the future of credit decisioning at Affirm&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Implement and scale data pipelines, new features, and algorithms that are essential to our production models&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Collaborate with the engineering, credit, and product teams to define requirements for new products&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;What we look for&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;p&gt;2+ years of experience as a machine learning engineer or PhD in a relevant field&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Proficiency in machine learning with experience in areas such as Generalized Linear Models, Gradient Boosting, Deep Learning, and Probabilistic Calibration. Domain knowledge in credit risk is a plus&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Strong engineering skills in Python and data manipulation skills like SQL&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Experience using large scale distributed systems like Spark or Ray&amp;nbsp;&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Experience using open source projects and software such as scikit-learn, pandas, NumPy, XGBoost, Kubeflow&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Experience developing machine learning models at scale from inception to business impact&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Excellent written and oral communication skills and the capability to drive cross-functional requirements with product and engineering teams&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;The ability to present technical concepts and results in an audience-appropriate way&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p&gt;Persistence, patience and a strong sense of responsibility \u2013 we build the decision making that enables consumers and partners to place their trust in Af",
+   "departments": [
+    {
+     "id": 4057215003,
+     "name": "Checkout",
+     "child_ids": [],
+     "parent_id": 4005044003
+    }
+   ],
+   "offices": [
+    {
+     "id": 4022513003,
+     "name": "Remote Canada",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4025301003
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/8205744003",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6057308003,
+   "location": {
+    "name": "Remote Canada"
+   },
+   "metadata": [
+    {
+     "id": 4128552003,
+     "name": "External Department",
+     "value": "Engineering",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28890347003,
+     "name": "PERM Job?",
+     "value": false,
+     "value_type": "yes_no"
+    }
+   ],
+   "id": 8205744003,
+   "updated_at": "2026-11-18T15:06:36-05:00",
+   "requisition_id": "JR104658",
+   "title": "Manager, Machine Learning Engineering",
+   "company_name": "Affirm",
+   "first_published": "2026-11-18T11:11:43-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Join Affirm as a Machine Learning Engineering Manager and lead our Commerce Optimization Machine Learning team. You will manage a team of ML engineers that builds and scales models, simulations, and optimization systems to improve how Affirm\u2019s products are configured and offered. Your team will use novel ML techniques and rich data representations to model consumer behavior, optimize pricing and financing offers, and drive better outcomes for consumers, merchants, and Affirm. Under your guidance, the team will develop reusable user behavior models that power applications across Affirm, from personalized experiences and targeted incentives to consumer engagement and growth.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;In this role, you will help shape the future of machine learning at Affirm, partnering with engineering, product, and risk leaders to design, implement, and scale advanced ML solutions that drive critical capabilities across the company. Your leadership will include mentoring engineers, bringing clarity to complex, ambiguous problems, and contributing to a cohesive long-term ML strategy.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you\u2019ll do&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;* Set the technical strategy for your team, and help your engineers tie it together with critical, business-impacting projects in our underwriting system&lt;/p&gt;\n&lt;p&gt;* Act as a force multiplier through your definition and advocacy of technical solutions and operational processes.&lt;/p&gt;\n&lt;p&gt;* Collaborate across teams in the product development lifecycle by partnering with product management, design, analytics, and risk to ensure technical sustainability, risks and trade-offs are well understood and managed.&lt;/p&gt;\n&lt;p&gt;* Develop talent by providing feedback and guidance, and leading by example.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What we look for&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;* Bachelor&#39;s in a technical field with 8+ years of industry experience, including 3+ years managing engineers.&lt;/p&gt;\n&lt;p&gt;* A background in financial services, specifically in credit / lending.&lt;/p&gt;\n&lt;p&gt;* Proficiency in machine learning with experience in areas including tree-based models, transformers, deep learning, and agentic ML.&lt;/p&gt;\n&lt;p&gt;* Strong engineering skills and the ability to provide hands-on technical leadership while working with our code and architecture.&lt;/p&gt;\n&lt;p&gt;* You thrive in ambiguity, and are comfortable moving from low-level language idioms all the way to the architecture of large systems to understand",
+   "departments": [
+    {
+     "id": 4057215003,
+     "name": "Checkout",
+     "child_ids": [],
+     "parent_id": 4005044003
+    }
+   ],
+   "offices": [
+    {
+     "id": 4022513003,
+     "name": "Remote Canada",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4025301003
+    },
+    {
+     "id": 4013021003,
+     "name": "Remote US",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4025301003
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/affirm/jobs/8011718003",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 5892868003,
+   "location": {
+    "name": "London"
+   },
+   "metadata": [
+    {
+     "id": 4128552003,
+     "name": "External Department",
+     "value": "Early Career",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28890347003,
+     "name": "PERM Job?",
+     "value": false,
+     "value_type": "yes_no"
+    }
+   ],
+   "id": 8011718003,
+   "updated_at": "2026-11-02T04:56:09-05:00",
+   "requisition_id": "JR104420",
+   "title": "Software Engineer I, Early Career (London)",
+   "company_name": "Affirm",
+   "first_published": "2026-10-12T04:43:12-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.&lt;/p&gt;&lt;/div&gt;&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;Affirm is reinventing credit to make it more honest and friendly, giving consumers the flexibility to buy now and pay later without any hidden fees or compounding interest.&lt;br&gt;&lt;br&gt;We\u2019re excited to welcome a new cohort of graduates with a computer science or related major who are ready to leverage their skills to drive real-world impact and shape the future of finance! &lt;br&gt;&lt;br&gt;In our hybrid early career program, you\u2019ll be paired with a tenured Affirmer and have an opportunity to collaborate in-person 3 days a week out of our London office. You&#39;ll experience the best of both worlds: the in-office experience and remote work. After the one-year, you can remain hybrid, go remote, or stay in an office. Opportunities are available across different tech stacks and teams so that you can find a perfect fit to launch your career with Affirm!&lt;/p&gt;\n&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;br&gt;&lt;strong&gt;What You&#39;ll Do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-pm-slice=&quot;1 1 []&quot;&gt;With the support of your team, you will work on tasks that contribute to the team&#39;s projects and goals.&lt;/li&gt;\n&lt;li data-pm-slice=&quot;1 1 []&quot;&gt;You will work collaboratively and proactively with your team and stakeholders, bringing them along for your work and helping to create visibility and dialog regarding the risks and trade-offs related to your work.&amp;nbsp;&lt;/li&gt;\n&lt;li data-pm-slice=&quot;1 1 []&quot;&gt;You will strike the right balance of speed and quality in your work, ensuring that we hit our business goals while protecting our systems from downtime.&lt;/li&gt;\n&lt;li data-pm-slice=&quot;1 1 []&quot;&gt;You will contribute to a sense of community on your team by engaging in growth and development activities.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;br&gt;&lt;strong&gt;What We Look For&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;You have mastered taking a simple problem or business scenario into a solution that interacts with multiple software components, and executing on it by writing clear, easily understood, well tested and extensible code.&lt;/li&gt;\n&lt;li&gt;You are comfortable navigating a large code base, debugging others&#39; code, and providing feedback to other engineers through code reviews.&lt;/li&gt;\n&lt;li&gt;Your experience demonstrates that you take ownership of your growth, proactively seeking feedback from your team, your manager, and your stakeholders.&lt;/li&gt;\n&lt;li&gt;You have strong verbal and written communication skills that support effective collaboration with our global engineering team.&lt;/li&gt;\n&lt;li&gt;This position requires either equivalent practical expe",
+   "departments": [
+    {
+     "id": 4057212003,
+     "name": "Financial Platforms - Engineering",
+     "child_ids": [],
+     "parent_id": 4005044003
+    }
+   ],
+   "offices": [
+    {
+     "id": 4031888003,
+     "name": "Remote UK",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4025301003
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": false,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 3
+ }
+}

@@ -1,0 +1,84 @@
+# Copy to settings.yaml (gitignored) and edit; without settings.yaml, jobscan uses this file.
+# Which scorer to use: local (any OpenAI-compatible model; see local_model) | anthropic
+# Env overrides: JOBSCAN_SCORER, JOBSCAN_MODEL, JOBSCAN_LLM_BASE_URL, JOBSCAN_ANTHROPIC_MODEL
+scorer: local
+
+resume_path: config/resume.md
+rubric_path: config/rubric.md
+db_path: data/jobs.db
+digest_dir: digests
+log_dir: logs
+
+fetch:
+  timeout_s: 20
+  retries: 3
+  concurrency_per_platform: 2
+  # Sent in the User-Agent so feed operators can reach you. Use a contact URL or email.
+  contact: ""                     # e.g. https://github.com/you or you@example.com
+
+local_model:
+  # Qwen3.6-27B at 4-bit. The vLLM recipe links Qwen/Qwen3.6-27B-GPTQ-Int4, but that
+  # repo is not public on Hugging Face (checked 2026-11-24). This AutoRound Int4 build
+  # is the most-downloaded public alternative; cyankiwi/Qwen3.6-27B-AWQ-INT4 also works.
+  # Fallback if too slow or OOM: openai/gpt-oss-20b
+  model: Lorbus/Qwen3.6-27B-int4-AutoRound
+  # Unset: jobscan starts vLLM itself (Linux/WSL2 + NVIDIA GPU) using the settings below.
+  # Set: use an OpenAI-compatible server that is already running, e.g.
+  #   http://localhost:11434/v1 (Ollama)  http://localhost:1234/v1 (LM Studio)
+  #   http://vllm:8000/v1 (docker compose)  https://api.openai.com/v1 (key in JOBSCAN_LLM_API_KEY)
+  # For hosted APIs set enable_thinking: null. See docs/models.md.
+  base_url: null
+  host: 127.0.0.1
+  port: 8000                      # overridden by VLLM_PORT
+  max_model_len: 16384
+  fallback_max_model_len: 8192    # retried once if the first start fails
+  gpu_memory_utilization: 0.90
+  enable_thinking: false          # null: don't send chat_template_kwargs (hosted APIs)
+  prefix_caching: true
+  text_only: true                 # adds --language-model-only (skip the vision encoder)
+  extra_args: []                  # appended verbatim to `vllm serve`
+  startup_timeout_s: 600
+  max_concurrency: 8
+  max_output_tokens: 1024
+
+anthropic:
+  model: claude-haiku-5-5
+  escalate: false                 # re-score local results in escalate_range with escalation_model
+  escalation_model: claude-sonnet-5-5
+  escalate_range: [70, 84]
+
+max_cost_usd_per_run: 0.50
+
+# One digest file per day (digests/YYYY-MM-DD.md/.html). At most max_matches roles a day
+# (strong first, best score first) and at most one per company; anything that doesn't fit
+# is carried over to the next day's digest. Use null for no limit.
+digest:
+  max_matches: 10
+  one_per_company: true
+
+# Only one real run per day; `jobscan run --force` overrides (dry runs are always allowed).
+
+email:
+  enabled: true                   # still requires SMTP_HOST in .env
+
+# Draft a short recruiter message for each digest match with these verdicts
+# (a second LLM call per match, cached; `jobscan message --posting-id <id>` for any posting).
+outreach:
+  enabled: true
+  verdicts: [strong]              # add possible to draft for those too
+
+# Recruiter mode (`jobscan shortlist`, MCP shortlist_candidates): rank resumes for one job.
+recruit:
+  rubric_path: config/candidate_rubric.md
+  output_dir: shortlists
+  top_n: 10
+  redact_contact_info: true       # strip emails, phone numbers and links before scoring
+  max_resume_chars: 12000
+
+# MCP server (`jobscan mcp`): folders its tools may read resumes and job descriptions from.
+# Add more with JOBSCAN_MCP_ALLOWED_DIRS (separated by ':' on Linux/macOS, ';' on Windows).
+mcp:
+  allowed_dirs: [resumes, jobs, examples]
+
+# Companies that validate-config should refuse to add (e.g. ones you've ruled out).
+do_not_add: []

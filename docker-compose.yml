@@ -1,0 +1,72 @@
+# Quick start (NVIDIA GPU):   docker compose up -d vllm
+#                             docker compose run --rm jobscan shortlist \
+#                               --resumes examples/recruit/resumes --job examples/recruit/job-senior-backend.md
+# No GPU: skip the vllm service and point JOBSCAN_LLM_BASE_URL at Ollama / LM Studio / any
+# OpenAI-compatible API, or set JOBSCAN_SCORER=anthropic. Details: docs/docker.md
+
+x-jobscan: &jobscan
+  build: .
+  image: jobscan:latest
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    JOBSCAN_MODEL: ${JOBSCAN_MODEL:-Lorbus/Qwen3.6-27B-int4-AutoRound}
+    JOBSCAN_LLM_BASE_URL: ${JOBSCAN_LLM_BASE_URL:-http://vllm:8000/v1}
+  extra_hosts:
+    - host.docker.internal:host-gateway   # reach Ollama/LM Studio on the host (Linux too)
+  volumes:
+    - ./config:/app/config                # settings, companies, rubrics, your resume.md
+    - ./data:/app/data
+    - ./digests:/app/digests
+    - ./shortlists:/app/shortlists
+    - ./logs:/app/logs
+    - ./resumes:/app/resumes:ro
+    - ./jobs:/app/jobs:ro
+
+services:
+  vllm:
+    image: vllm/vllm-openai:v0.34.0
+    command:
+      - ${JOBSCAN_MODEL:-Lorbus/Qwen3.6-27B-int4-AutoRound}
+      - --max-model-len=${VLLM_MAX_MODEL_LEN:-16384}
+      - --gpu-memory-utilization=0.90
+      - --max-num-seqs=8
+      - --enable-prefix-caching
+      - --language-model-only
+      - '--default-chat-template-kwargs={"enable_thinking": false}'
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+    volumes:
+      - ${HF_HOME:-~/.cache/huggingface}:/root/.cache/huggingface
+    ports:
+      - 127.0.0.1:${VLLM_PORT:-8000}:8000
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      start_period: 15m                   # the first start downloads ~19 GB of weights
+      retries: 5
+    restart: unless-stopped
+
+  # CLI: docker compose run --rm jobscan <command>
+  jobscan:
+    <<: *jobscan
+    profiles: [cli]
+
+  # MCP over Streamable HTTP at http://127.0.0.1:8765/mcp. Needs JOBSCAN_MCP_TOKEN in .env
+  # (clients send "Authorization: Bearer <token>"); published on localhost only.
+  mcp:
+    <<: *jobscan
+    profiles: [mcp]
+    command: ["mcp", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8765"]
+    ports:
+      - 127.0.0.1:8765:8765

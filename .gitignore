@@ -1,0 +1,35 @@
+# Runtime folders: keep them in git (so Docker doesn't create them as root), not their contents
+data/*
+!data/.gitkeep
+digests/*
+!digests/.gitkeep
+shortlists/*
+!shortlists/.gitkeep
+resumes/*
+!resumes/.gitkeep
+jobs/*
+!jobs/.gitkeep
+logs/*
+!logs/.gitkeep
+.env
+# Personal config and data: committed *.example.* templates are used when these are missing
+config/settings.yaml
+config/companies.yaml
+config/filters.yaml
+config/rubric.md
+config/resume.md
+eval/labels.csv
+eval/snapshots/*
+!eval/snapshots/.gitkeep
+eval/results/*
+!eval/results/.gitkeep
+docs/design/original-spec.md
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.bak-*

@@ -1,0 +1,45 @@
+# Companies whose job boards are scanned. Copy to companies.yaml (gitignored) and edit;
+# without companies.yaml, jobscan uses this file. Adding a company is one entry:
+#   platform: greenhouse | lever | ashby | manual
+#   token:    the board slug from the careers URL (boards.greenhouse.io/<token>,
+#             jobs.lever.co/<token>, jobs.ashbyhq.com/<token>)
+#   tier:     priority | tier2 | warm_intro | later  (scoring order and digest notes)
+# `manual` companies (Workday or custom sites) aren't fetched; they're listed in the digest
+# footer with their careers_url. Run `jobscan validate-config` to check every board.
+
+- name: Stripe
+  platform: greenhouse
+  token: stripe
+  tier: priority
+- name: Datadog
+  platform: greenhouse
+  token: datadog
+  tier: priority
+- name: Cloudflare
+  platform: greenhouse
+  token: cloudflare
+  tier: tier2
+- name: Plaid
+  platform: ashby
+  token: plaid
+  tier: tier2
+- name: Supabase
+  platform: ashby
+  token: supabase
+  tier: tier2
+- name: Notion
+  platform: ashby
+  token: notion
+  tier: tier2
+- name: Wave
+  platform: lever
+  token: waveapps
+  tier: tier2
+- name: Palantir
+  platform: lever
+  token: palantir
+  tier: warm_intro
+- name: Example Workday Co
+  platform: manual
+  careers_url: https://example.com/careers
+  tier: later
